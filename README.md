@@ -17,4 +17,4 @@ Una aplicación de consola interactiva desarrollada en **Python puro** para gest
 3. Abrí una terminal (PowerShell o CMD) en la carpeta del proyecto.
 4. Ejecutá el siguiente comando:
    ```bash
-   python app.py
+   python asado.py
